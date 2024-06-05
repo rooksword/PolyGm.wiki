@@ -1,4 +1,8 @@
-Preface: Unfortunately the setup guide is not very detailed and the experience is not as nice as I would like currently. I'm working on improving this so watch out for updates.
+Preface:
+
+Unfortunately the setup guide is not very detailed and the experience is not as nice as I would like currently. I'm working on improving this so watch out for updates.
+
+Setup guide:
 
 - Download the .yymps
 - Add the demo folder if you are testing PolyGm in a blank project or want to use the demo sprites
