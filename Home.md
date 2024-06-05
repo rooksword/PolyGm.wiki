@@ -12,4 +12,3 @@ Setup guide:
 - It's up to you to work out how you will instantiate the two mandatory objects (PolyGmCamera and PolyGmEditor).
   - Determine what part of the game you want the polygon editor to appear in (for example, if your game only has two rooms (rm_menu and rm_game) you would probably want the level editor to appear in rm_game).
   - Then decide how you will create the two objects. One way would be to have a button press deactivate any existing camera or visual effects and create the two objects.
-- Finally, it's up to you to implement saving
