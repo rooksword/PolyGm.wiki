@@ -4,7 +4,7 @@ PolygonDuplicate(_polygon, _x_offset, _y_offset);
 
 Drawing a polygon
 
-Move point
+PolygonPointMove(_p, _x, _y)
 
 Move polygon
 
