@@ -1,18 +1,18 @@
-Creating a polygon
+PolygonCreate(_x, _y, _layer, _colour, _alpha, _sprite)
 
 PolygonDuplicate(_polygon, _x_offset, _y_offset);
 
-Drawing a polygon
+To add a point to a polygon, use an array_ function to push or insert a Vec2 point into one PolyGmShape's 'array' array.
 
 PolygonPointMove(_p, _x, _y)
 
-Move polygon
+To move a polygon, iterate through the points of one PolyGmShape's 'array' array and use the above function.
 
 PolygonRotate(_spd);
 
-Delete point
+PolygonPointDelete(_p)
 
-Delete polygon
+To delete a polygon, use instance_destroy( the instance of PolyGmShape you wish to delete).
 
 Calculate polygon bounding box
 
